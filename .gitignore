@@ -1,0 +1,61 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+*.class
+
+# Gradle files
+*.iml
+.gradle
+/build
+/local.properties
+
+# Local configuration
+local.properties
+
+# Android Studio
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+
+# Keystore files - IMPORTANTE: No subir al repositorio
+*.jks
+*.keystore
+
+# Firebase - IMPORTANTE: No subir credenciales
+google-services.json
+firebase.json
+.firebaserc
+
+# Sensitive data
+*.key
+*.pem
+
+# Log Files
+*.log
+
+# Database files
+*.db
+*.sqlite
+
+# Android Profiling
+*.hprof
+
+# Backup files
+*~
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db

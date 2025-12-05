@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(\"/c/Users/lopez/AndroidStudioProjects/SonrieClaude/app/src/main/java/com/example/sonrieclaude/ui/viewmodel/AppViewModel_temp.kt\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

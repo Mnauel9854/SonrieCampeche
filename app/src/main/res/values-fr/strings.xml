@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SourireCampeche</string>
+
+    <!-- Login / Register -->
+    <string name="login_title">Bienvenue</string>
+    <string name="register_title">Créer un compte</string>
+    <string name="name_label">Nom</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Mot de passe</string>
+    <string name="login_button">Connexion</string>
+    <string name="register_button">S\'inscrire</string>
+    <string name="no_account">Vous n\'avez pas de compte?</string>
+    <string name="already_have_account">Vous avez déjà un compte?</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Bonjour, %s!</string>
+    <string name="mood_question">Comment vous sentez-vous aujourd\'hui?</string>
+    <string name="weekly_progress">Progrès hebdomadaire</string>
+    <string name="active_days">Jours actifs</string>
+    <string name="exercises_completed">Exercices</string>
+    <string name="wellbeing_percentage">Bien-être</string>
+    <string name="recommended_exercises">Recommandé pour vous</string>
+
+    <!-- Moods -->
+    <string name="mood_good">Bien</string>
+    <string name="mood_normal">Normal</string>
+    <string name="mood_sad">Triste</string>
+    <string name="mood_anxious">Anxieux</string>
+
+    <!-- Tests -->
+    <string name="tests_title">Tests psychologiques</string>
+    <string name="anxiety_test">Test d\'anxiété</string>
+    <string name="mood_test">Test d\'humeur</string>
+    <string name="stress_test">Test de stress</string>
+    <string name="self_esteem_test">Test d\'estime de soi</string>
+    <string name="start_test">Commencer le test</string>
+    <string name="test_questions">%d questions</string>
+    <string name="test_duration">%d min</string>
+
+    <!-- Community -->
+    <string name="community_title">Communauté</string>
+    <string name="new_post">Que souhaitez-vous partager?</string>
+    <string name="publish_button">Publier</string>
+    <string name="likes_count">%d j\'aime</string>
+
+    <!-- Chat -->
+    <string name="chat_title">Chat de soutien</string>
+    <string name="chat_placeholder">Écrivez votre message...</string>
+    <string name="chat_send">Envoyer</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Paramètres</string>
+    <string name="profile_section">Profil</string>
+    <string name="preferences_section">Préférences</string>
+    <string name="notifications_label">Notifications</string>
+    <string name="language_label">Langue</string>
+    <string name="theme_label">Thème sombre</string>
+    <string name="change_password">Changer le mot de passe</string>
+    <string name="statistics">Statistiques</string>
+    <string name="app_info">À propos</string>
+    <string name="logout">Déconnexion</string>
+
+    <!-- Emergency Resources -->
+    <string name="emergency_title">Ressources d\'urgence</string>
+    <string name="emergency_alert">Besoin d\'aide urgente?</string>
+    <string name="call_now">Appeler maintenant</string>
+
+    <!-- Notifications -->
+    <string name="notification_title">SourireCampeche</string>
+    <string name="notification_reminder">N\'oubliez pas de prendre soin de votre santé mentale aujourd\'hui</string>
+
+    <!-- Common -->
+    <string name="back">Retour</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="continue_button">Continuer</string>
+    <string name="finish">Terminer</string>
+    <string name="loading">Chargement...</string>
+    <string name="error">Erreur</string>
+    <string name="success">Succès</string>
+</resources>
